@@ -97,5 +97,5 @@ sudo apt-get install python-numpy python-rsvg python-imaging python-psycopg2
 
 ## Summary
 
-Basic software needed to start development locally is installed. You can [[set up MTB map project | MTBMapSetup]] now. If you want to enable routing, follow [[RoutingInstallation]] instructions. To set up tile serving functionality, see [[TileServerSetup]]
+Basic software needed to start development locally is installed. You can [[set up MTB map project | MTB-Map-Setup]] now. If you want to enable routing, follow [[Routing-Installation]] instructions. To set up tile serving functionality, see [[Tile-Server-Setup]]
 
