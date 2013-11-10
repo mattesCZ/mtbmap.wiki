@@ -54,7 +54,7 @@ We don't have tutorial for this yet. You can have a look at files in `height_dat
 
 ## Configure Mapnik style file
 
-Mapnik styles are located in `styles/mapnik/my_styles`. Update carefully all data sources in `mapnik2normal.py`. Set correct database names and ports, paths to shapefiles and height files. You can do the same with `mapnik2print.py`, but it can be done automatically later. Set database password entity in file `../inc/ent.xml.inc`.
+Mapnik styles are located in `styles/mapnik/my_styles`. Update carefully all data sources in `mapnik2normal.xml`. Set correct database names and ports, paths to shapefiles and height files. You can do the same with `mapnik2print.xml`, but it can be done automatically later. Set database password entity in file `../inc/ent.xml.inc`.
 
 ## Create map image
 
