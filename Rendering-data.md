@@ -26,9 +26,9 @@ Extract these files in this directory:
 
 ## Import OpenStreetMap data
 
-Open file `osm_data_processing/default.conf`, edit it according to your system configuration. Choose any data source you want. Anyway, import can take huge amount of time. I can recommend some small and well mapped area for testing purposes. For example extract of German region Saarland here: http://download.geofabrik.de/europe/germany/saarland-latest.osm.pbf. Import should take less than 5 minutes:
+Open file `mtbmap/settings_local.py`, edit variables prefixed with `OSM_*` and `OSM2PGSQL_*` according to your system configuration. Choose any data source you want. Anyway, import can take huge amount of time. I recommend some small and well mapped area for testing purposes. For example extract of German region Saarland here: http://download.geofabrik.de/europe/germany/saarland-latest.osm.pbf. Import should take up less than 5 minutes:
 
-    python manage.py update_rendering_data ./osm_data_processing/default.conf
+    python manage.py update_rendering_data
 
 The same command is used to reimport data again, old records are deleted.
 
