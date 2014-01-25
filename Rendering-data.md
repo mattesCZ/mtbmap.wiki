@@ -30,7 +30,7 @@ Open file `mtbmap/settings_local.py`, edit variables prefixed with `OSM_*` and `
 
     python manage.py update_rendering_data
 
-The same command is used to reimport data again, old records are deleted.
+The same command is used to reimport data again, old records are deleted. There are plenty of other OSM data extracts from [Geofabrik](http://download.geofabrik.de/). If you cannot find one that suits your needs, use [Osmosis](http://wiki.openstreetmap.org/wiki/Osmosis) to create any extract you want.
 
 ## Download and create height data
 
