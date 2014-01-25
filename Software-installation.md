@@ -2,7 +2,7 @@ Tutorial for installation of all third party software components needed to run M
 
 ## Development tools
 
-    sudo apt-get install git-core wget tar unzip bzip2 build-essential python-pip g++ gcc libxml2-dev
+    sudo apt-get install git-core wget tar unzip bzip2 build-essential python-pip g++ gcc libxml2-dev libbz2-dev automake
 
 ## PostgreSQL database
 
@@ -54,7 +54,11 @@ Install version >= 2.1.0, more info here: http://postgis.net/docs/manual-2.1/pos
 
 ## Osm2pgsql
 
-Download current GIT version, see http://wiki.openstreetmap.org/wiki/Osm2pgsql for more info. Installation is not necessary.
+Download current GIT version, see http://wiki.openstreetmap.org/wiki/Osm2pgsql for more info. Installation is not necessary. You may want to read PBF files. Install following libraries:
+
+    sudo apt-get install libprotobuf-c0-dev protobuf-c-compiler
+
+Now it is possible to compile Osm2pgsql from source:
 
     git clone https://github.com/openstreetmap/osm2pgsql.git
     cd osm2pgsql
@@ -68,6 +72,7 @@ Download current GIT version, see http://wiki.openstreetmap.org/wiki/Osm2pgsql f
 Use latest stable version of mapnik, see https://github.com/mapnik/mapnik/wiki/UbuntuInstallation for current info. Install dependencies:
 
     sudo apt-get install libicu-dev python-dev libfreetype6 libfreetype6-dev libjpeg-dev libltdl7 libltdl-dev libpng-dev libtiff-dev libcairo2 libcairo2-dev python-cairo python-cairo-dev libcairomm-1.0-1 libcairomm-1.0-dev ttf-unifont ttf-dejavu ttf-dejavu-core ttf-dejavu-extra python-nose clang libpq-dev
+    sudo apt-get install libboost-filesystem1.48-dev libboost-program-options1.48-dev libboost-python1.48-dev libboost-regex1.48-dev libboost-system1.48-dev libboost-thread1.48-dev
 
 Download and install from source:
 
@@ -92,8 +97,8 @@ We use web server Apache with mod_wsgi:
 
 ## Django and other python libs
 
-sudo pip install Django==1.5.4 django-transmeta South
-sudo apt-get install python-numpy python-rsvg python-imaging python-psycopg2
+    sudo pip install Django==1.5.5 django-transmeta South
+    sudo apt-get install python-numpy python-rsvg python-imaging python-psycopg2
 
 ## Summary
 
