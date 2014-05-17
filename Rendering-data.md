@@ -16,7 +16,7 @@ Create directory `world_boundaries`, download planet shapefiles:
     cd Data/shp/world_boundaries
     wget http://tile.openstreetmap.org/processed_p.tar.bz2
     wget http://tile.openstreetmap.org/shoreline_300.tar.bz2
-    wget http://www.naturalearthdata.com/http//www.naturalearthdata.com/download/110m/cultural/ne_110m_admin_0_boundary_lines_land.zip
+    wget http://www.nacis.org/naturalearth/110m/cultural/ne_110m_admin_0_boundary_lines_land.zip
 
 Extract these files in this directory:
 
