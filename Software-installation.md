@@ -97,8 +97,9 @@ We use web server Apache with mod_wsgi:
 
 ## Django and other python libs
 
-    sudo pip install Django==1.5.5 django-transmeta South
-    sudo apt-get install python-numpy python-rsvg python-imaging python-psycopg2
+    sudo pip install  "Django>=1.6,<1.7" django-transmeta South
+    sudo apt-get install python-psycopg2
+    sudo pip install Pillow numpy cairosvg
 
 ## Summary
 
