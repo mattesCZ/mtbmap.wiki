@@ -26,7 +26,7 @@ Extract these files in this directory:
 
 ## Import OpenStreetMap data
 
-Open file `mtbmap/settings_local.py`, edit variables prefixed with `OSM_*` and `OSM2PGSQL_*` according to your system configuration. Choose any data source you want. Anyway, import can take huge amount of time. I recommend some small and well mapped area for testing purposes. For example extract of German region Saarland here: http://download.geofabrik.de/europe/germany/saarland-latest.osm.pbf. Import should take up less than 5 minutes:
+Open file `mtbmap/settings/local.py`, edit variables prefixed with `OSM_*` and `OSM2PGSQL_*` according to your system configuration. Choose any data source you want. Anyway, import can take huge amount of time. I recommend some small and well mapped area for testing purposes. For example extract of German region Saarland here: http://download.geofabrik.de/europe/germany/saarland-latest.osm.pbf. Import should take up less than 5 minutes:
 
     python manage.py update_rendering_data
 
@@ -38,7 +38,7 @@ The same command is used to reimport data again, old records are deleted. There 
 
 Generating of altitude profile needs old SRTMv2 data. You can download it from http://dds.cr.usgs.gov/srtm/version2_1/SRTM3/
 
-Save these height files in the directory `Data/shadingdata/SRTMv2`. Don't extract ZIP files. Correct variable `SRTM_DATA` in `settings_local.py` if necessary. For Saarland, you will need only `N49E006.hgt.zip` and `N49E007.hgt.zip`.
+Save these height files in the directory `Data/shadingdata/SRTMv2`. Don't extract ZIP files. Override variable `SRTM_DATA` from `base.py` in `local.py` if necessary. For Saarland, you will need only `N49E006.hgt.zip` and `N49E007.hgt.zip`.
 
 ### Hillshading, hypsometry, contours
 
