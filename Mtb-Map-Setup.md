@@ -6,11 +6,18 @@ Clone project source files directly from this repository:
 
     git clone https://github.com/mattesCZ/mtbmap.git
 
-Navigate to the project directory. There are several application directories and configuration directory `mtbmap`. Create a copy of file `settings_local.py.example`, call it `settings_local.py`. You can override default parameters defined in `settings.py` there.
+Navigate to the project directory. There are several application directories and configuration directory `mtbmap/settings`. There are multiple settings modules. `base.py` is the one that all other inherit from. To be able to run the project, create file `secrets.json` with secret parameters:
+
+    // secrets.json example
+    {
+        "SECRET_KEY": "django_app_secret_key",
+        "DB_PASSWORD": "database_password",
+        "DB_USER": "database_user_name"
+    }
 
 ## Create databases
 
-As you can see in `settings_local.py`, we need two databases for our project. First to store basic apps data (default), second to store geographic data, which should be updated regularly (osm_data).
+As you can see in `base.py`, we need two databases for our project. First to store basic apps data (default), second to store geographic data, which should be updated regularly (osm_data).
 
 If you don't have your own database user, create it as user `postgres`:
 
@@ -30,14 +37,14 @@ With routing app installed, add extension PgRouting:
 
     psql -d mtbmap_data -c "CREATE EXTENSION pgrouting"
 
-You can use database names of your choice. Remember to update this settings in `settings_local.py`.
+You can set database names of your choice.
 
 ### Create database tables in both databases
 
     python manage.py syncdb
     python manage.py syncdb --database=osm_data
 
-## Populate default map data
+## Load default map data
 
     python manage.py loaddata map/fixtures/*.json
 
